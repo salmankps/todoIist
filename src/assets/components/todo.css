@@ -1,0 +1,44 @@
+.todoForm{
+height: 100vh;
+width: 100%;
+background-color: white;
+border-radius: 10px;
+padding: 20px;
+color: #2a2929;
+box-sizing: border-box;
+
+}
+input{
+    flex: 1;
+    
+    height: 50px;
+    border-radius: 10px;
+}
+button{
+    color: white;
+}
+.field{
+    display: flex;
+    gap: 10px;
+}
+.taskCard{
+    display: flex;
+    background-color: rgb(123, 160, 148);
+    color: #2a2929;
+    padding:0 10px;
+    margin: 15px 5px;
+    align-items: center;
+    border-radius: 10px;
+    justify-content: space-between;
+    box-sizing: border-box;
+    min-height: 60px;
+}
+.deleteButton{
+    color: rgb(170, 5, 5);
+    font-weight: bold;
+    cursor: pointer;
+
+}
+.text{
+    flex: 1;
+}
